@@ -1,0 +1,154 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+
+/* body{
+    background: #c4c4c4;
+} */
+
+.Header{
+    background-color: #c4c4c4;
+    /* width: 200%;
+    height: 6%; */
+    width: 100%;
+   height: 100vh;
+
+    display: flex;
+    justify-content: space-between;
+    /* padding: 5px 5px; */
+    padding: 1px;
+    /* box-shadow: 10px 10px 5px rgb(0, 0, 0); */
+} 
+.Header{
+    width: -100vh;
+    height: 50px;
+}
+
+
+.Header-1{
+    background: rgba(255, 255, 255 ,0.6);
+    /* background-color: #ffffff; */
+    width: 10px;
+    height: 10px;
+    padding: 10px 10px;
+    margin: 5px 10px;
+    border-radius: 1px;
+    /* box-shadow: 10px 10px 5px lightblue; */
+}
+
+.Header-2{
+    background: rgba(255, 255, 255 ,0.6);
+    /* background-color: #ffffff; */
+    width: 10px;
+    height: 10px;
+    padding: 10px 10px;
+    margin: 5px 10px;
+    border-radius: 1px;
+}
+
+.Header-3{
+    background-color: #ffffff;
+    width: 100%;
+    height: 1.5vh;
+    padding: 10px 10px;
+    margin: 5px 10px;
+    border-radius: 5px;
+}
+.Header-4{
+    background: rgba(255, 255, 255 ,0.6);
+    /* background-color: #ffffff; */
+    width: 10px;
+    height: 10px;
+    padding: 10px 10px;
+    margin: 5px 10px;
+    border-radius: 1px;
+}
+.Header-5{
+    background: rgba(255, 255, 255 ,0.6);
+    /* background-color: #ffffff; */
+    width: 10px;
+    height: 10px;
+    padding: 10px 10px;
+    margin: 5px 10px;
+    border-radius: 1px;
+}
+.HeaderOne{
+   background:linear-gradient(rgba(0,0,0 ,0.8),rgba(0,0,0,0.6)) ,url(Assets/12.jpg);
+   width: 100%;
+   height: 90vh;
+   padding: 10xpx 1px;
+   color: white;
+
+}
+
+#SectionOne{
+    text-align: center;
+    /* color: white; */
+    /* padding: 30vh */
+    height: 30px;
+    font-size: 1.2em;
+    margin-left: 10%;
+    padding-right: 30px;
+    /* background:#c4c4c4 ; */
+}
+.SectionTwo{
+    font-size: 2.3em;
+    /* padding-left: 10px; */
+    /* padding-right: 90px; */
+    margin-left: 90px;
+    text-align: center;
+    margin-top: 30px;
+}
+#Land{
+    text-align: center;
+    margin-top: 100px;
+    font-weight: bolder;
+    font-size: 5em;
+}
+.Lass{
+    text-align: center;
+    font-size: 2.3em;
+    gap: 5px;
+    padding: 10px 10px;
+    margin-top: 3px;
+
+}
+.Lass p {
+    margin: 20px;
+    gap: 20px;
+    /* font-size: 2.4em; */
+}
+.Lase{
+    margin: 30px;
+    font-size: 0.9em;
+}
+
+.Box{
+    display: flex;
+    gap: 30px;
+    justify-content: center;
+    margin-top: 30px;
+    /* border-radius: 20px; */
+}
+
+
+.Box-Icons{
+    background-color: rgb(211, 211, 211);
+   padding: 4px 4px; 
+   gap: 3px;
+   padding-left: 30px;
+    width: 200px;
+    height: 30px;
+    display: flex;
+    padding-top: 12px;
+    padding-left: 10px;
+    border-radius: 6px;
+}
+.Nombre{
+    background-color: #ece6e6;
+}
+
+.Nombre-1 img{
+    width: 100px;
+}
